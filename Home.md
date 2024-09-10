@@ -14,3 +14,5 @@
 | 51 | 8 | Last recorded entries limit |
 | 59 | 8 | Index log pointer |
 | 67 | 1 | Extended boot code exist(can be 0 - false or 1 - true) |
+| 68 | 441 | Boot code |
+| 509 | 3 | Extended boot code JMP instruction |
