@@ -1,5 +1,5 @@
 ### Superblock structure:
-| Tables        | Are           | Cool  |
+| Offset        | Size in bytes           | Field  |
 | ------------- |:-------------:| -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
