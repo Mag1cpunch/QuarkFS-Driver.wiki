@@ -1,6 +1,6 @@
 ### Superblock structure:
 | Offset        | Size in bytes           | Field  |
 | ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| 0 | r | $1600 |
+| c | c |   $12 |
+| z | a |    $1 |
