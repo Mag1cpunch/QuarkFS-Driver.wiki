@@ -1,1 +1,1 @@
-### Superblock Structure:
+### Superblock structure:
